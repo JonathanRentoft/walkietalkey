@@ -17,10 +17,10 @@
     "@walkietalkey/protocol": "workspace:*"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "^1.4.9",
-    "@types/node": "^26.6.5",
+    "@cloudflare/vitest-plugin": "^1.10.4",
+    "@types/node": "^26.6.11",
     "typescript": "^6.0.3",
-    "vitest": "^5.0.5",
-    "wrangler": "^4.154.0"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.171.1"
   }
 }
